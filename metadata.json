@@ -1,0 +1,5 @@
+{
+  "name": "LexiGen AI - Legal Suite",
+  "description": "Plataforma inteligente para la generación, análisis y validación de documentos legales y notariales utilizando Google Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
